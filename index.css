@@ -1,0 +1,10 @@
+.top-icons a {
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.top-icons a:hover {
+  color: #f5a800;
+  transform: scale(1.2);
+}
